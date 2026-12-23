@@ -1,0 +1,6 @@
+@MiniAura_HostAddress = http://localhost:5242
+
+GET {{MiniAura_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
